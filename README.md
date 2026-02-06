@@ -33,4 +33,5 @@ Simple! Dobble click the `.exe` file. 😀
 
 For any questions, feedback, or suggestions, hit up [aravashashank@gmail.com](mailto:aravashashank@gmail.com).
 
+<!-- inspired by https://github.com/kavicastelo/win-x86-cpp-console-games/tree/master -->
 ---
