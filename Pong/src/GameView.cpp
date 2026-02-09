@@ -117,7 +117,7 @@ struct GameView : public sf::RenderWindow {
             text.setFillColor(sf::Color::Red);
             text.setOutlineColor(sf::Color::Black);
             text.setOutlineThickness(3.0f);
-            text.setPosition({textPos.x * 1.45f, textPos.y * 1.4f});
+            text.setPosition({textPos.x * 1.45f, textPos.y});
             text.setString(sf::String(std::to_string(counter)));
 
             sf::Clock clock;

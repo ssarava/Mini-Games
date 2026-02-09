@@ -1,4 +1,5 @@
 #include <SFML/Graphics.hpp>
+#include <iostream>
 
 struct Message : public sf::RectangleShape {
     private:
@@ -8,7 +9,7 @@ struct Message : public sf::RectangleShape {
     public:
         static const sf::Font font;
         Message() {
-            std::cout << "size of Message: " << sizeof(Ball) << std::endl;
+            std::cout << "size of Message: " << sizeof(Message) << std::endl;
         }
         Message(sf::Vector2f sizeIn) : screenWidth{sizeIn.x}, screenHeight{sizeIn.y}, sf::RectangleShape{{3.0f * sizeIn.x / 4.0f, 3.0f * sizeIn.y / 4.0f}} {
             
@@ -24,7 +25,7 @@ struct Message : public sf::RectangleShape {
             text.setFillColor(sf::Color::Red);
             text.setOutlineColor(sf::Color::Black);
             text.setOutlineThickness(3.0f);
-            text.setPosition({size.x / 1.5f, size.y / 4.0f});
+            text.setPosition({size.x / 1.5f, size.y / 3.0f});
             std::cout << "size of Message: " << sizeof(Message) << std::endl;
         }
 
