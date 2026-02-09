@@ -1,3 +1,23 @@
+// #include "Ball.hpp"
+
+// Ball::Ball(float radius, int screenWidthIn, int screenHeightIn): sf::CircleShape(radius), direction{sf::Vector2(RIGHT, DOWN)}, screenWidth{screenWidthIn}, screenHeight{screenHeightIn} {
+// }
+
+// Ball::Ball(int screenWidthIn, int screenHeightIn): Ball(5.0f, screenWidthIn, screenHeightIn) {
+// }
+
+// void Ball::setDirectionX(Direction dir) {
+//     this->direction.x = dir;
+// }
+
+// void Ball::setDirectionY(Direction dir) {
+//     this->direction.y = dir;
+// }
+
+// const sf::Vector2<Direction>& Ball::getDirection() const {
+//     return direction;
+// }
+
 #include <SFML/Graphics.hpp>
 
 enum Direction {
