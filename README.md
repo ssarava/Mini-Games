@@ -6,7 +6,9 @@ Welcome to my  Mini Games repository! This collection includes games and other s
 
 <!--So far, this repository contains the following: -->
 
-1. **Brick Breaker**: A simple Brick Breaker clone that demonstrates user input handling and basic movement mechanics using SFML. This is my first game.
+1. **Brick Breaker**: A simple Brick Breaker clone demonstrating user input handling and basic movement mechanics.
+2. **Pong**: A simple clone of the original Atari classic.
+3. other projects need refinement before publishing
 
 <!--
 ## Usage
@@ -31,7 +33,7 @@ Simple! Dobble click the `.exe` file. 😀
 
 ## Contact
 
-For any questions, feedback, or suggestions, hit up [aravashashank@gmail.com](mailto:aravashashank@gmail.com).
+For any questions, feedback, or suggestions, email [aravashashank@gmail.com](mailto:aravashashank@gmail.com).
 
 <!-- inspired by https://github.com/kavicastelo/win-x86-cpp-console-games/tree/master -->
 ---
