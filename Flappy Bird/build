@@ -1,0 +1,10 @@
+#!/usr/bin/env bash
+
+file=""
+if [[ "$#" -lt 1 ]]; then
+    file="./src/main.cpp"
+else
+    file=$1
+fi
+# g++ $file -std=c++20 -I/usr/local/Cellar/sfml/3.0.2/include -o prog -L/usr/local/Cellar/sfml/3.0.2/lib/ -lsfml-graphics -lsfml-window -lsfml-system -arch x86_64
+g++ $file -std=c++20 -I../include/ -o prog -L../libs/ -lsfml-graphics -lsfml-window -lsfml-system -lsfml-audio -arch x86_64

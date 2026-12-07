@@ -4,8 +4,12 @@
             "name": "Mac",
             "includePath": [
                 "${default}",
-                "/Users/Shashank_1/Desktop/Github/Mini-Games/include"
+                "${workspaceFolder}/**",
+                "/opt/homebrew/include"
             ],
+            "compilerPath": "/usr/bin/clang",
+            "cStandard": "c17",
+            "cppStandard": "c++17",
             "defines": [],
             "intelliSenseMode": "macos-clang-arm64"
         }

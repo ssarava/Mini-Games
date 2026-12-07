@@ -34,4 +34,4 @@ struct Message : public sf::RectangleShape {
         }
 };
 
-const sf::Font Message::font = sf::Font("/Users/Shashank_1/Desktop/Github/Mini-Games/Pong/src/font.ttf");
+const sf::Font Message::font = sf::Font("src/font.ttf");
